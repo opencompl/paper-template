@@ -2,7 +2,9 @@ name: Push copy to private repo
 
 permissions: write-all
 
-on: [push]
+on:
+  push:
+    branches: [main]
 
 jobs:
   push-to-repo:
